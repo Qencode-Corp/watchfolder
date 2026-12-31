@@ -17,7 +17,7 @@ Use this script to monitor an S3 bucket or an FTP folder and automatically launc
  1. Create user 'encoder'. Under the user's home dir create a folder named "watchbucket" and clone the script into it:
 
 ```
-git clone https://github.com/qencode-dev/watchfolder.git /home/encoder/watchbucket/
+git clone https://github.com/Qencode-Corp/watchfolder.git /home/encoder/watchbucket/
 ```
 
  2. Create a database by running sql scripts from _sql/database_ddl.sql and set db access params in watchbucket/settings/db.py
